@@ -1,0 +1,60 @@
+{
+  "name": "@get401/next",
+  "version": "0.1.0",
+  "description": "get401 authentication for Next.js — middleware, route handler wrappers, and server-side session helpers.",
+  "keywords": [
+    "get401",
+    "nextjs",
+    "next.js",
+    "next",
+    "authentication",
+    "auth",
+    "jwt",
+    "middleware",
+    "app-router",
+    "server"
+  ],
+  "license": "MIT",
+  "homepage": "https://get401.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/get401/js-next"
+  },
+  "bugs": "https://github.com/get401/js-next/issues",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@get401/node": "file:../get401-node"
+  },
+  "peerDependencies": {
+    "next": ">=14.0.0"
+  },
+  "devDependencies": {
+    "next": "^15.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
